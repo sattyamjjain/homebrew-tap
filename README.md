@@ -1,20 +1,18 @@
-# Sattyamjjain Tap
+# sattyamjjain/tap
 
-## How do I install packages?
+Homebrew formulae for [agent-airlock](https://github.com/sattyamjjain/agent-airlock), an
+in-process contract layer and type-checker for AI agent tool calls.
 
-`brew install sattyamjjain/tap/<package>`
-
-You can also run `brew tap sattyamjjain/tap` and then install by name.
-If a formula and a cask share a name, use `brew install --cask` to select the cask.
-
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "sattyamjjain/tap"
-brew "<formula>"
-cask "<cask>"
+```console
+$ brew install sattyamjjain/tap/agent-airlock
+$ airlock --help
 ```
 
-## Documentation
+Or `brew tap sattyamjjain/tap`, then `brew install agent-airlock`.
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+The formula installs the core package (Pydantic only) into its own virtualenv and uses
+homebrew-core's `pydantic` formula. Optional extras are not installed: use
+`pip install "agent-airlock[<extra>]"` for those. The formula's source of truth is
+[`packaging/homebrew/agent-airlock.rb`](https://github.com/sattyamjjain/agent-airlock/blob/main/packaging/homebrew/agent-airlock.rb)
+in the agent-airlock repository; security issues go to its
+[security policy](https://github.com/sattyamjjain/agent-airlock/blob/main/SECURITY.md).
