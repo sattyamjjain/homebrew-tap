@@ -1,31 +1,31 @@
 # Rendered by scripts/render_packaging.py in sattyamjjain/agent-audit-kit from
-# packaging/homebrew/agent-audit-kit.rb.tmpl, for release v0.7.8. Each release
+# packaging/homebrew/agent-audit-kit.rb.tmpl, for release v0.7.9. Each release
 # replaces this file; change the template there, not here.
 class AgentAuditKit < Formula
   desc "Security scanner for MCP-connected AI agent pipelines"
   homepage "https://github.com/sattyamjjain/agent-audit-kit"
-  version "0.7.8"
+  version "0.7.9"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.8/agent-audit-kit_0.7.8_darwin_arm64.tar.gz"
-      sha256 "97c9d2eed6e0c398c4c493dae3a13d653ce4429e562d139c4dea53d55b305672"
+      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.9/agent-audit-kit_0.7.9_darwin_arm64.tar.gz"
+      sha256 "50178019d91f7567a63e51becadb3e5f9aea7ba1a34886a48ebcb28655b0cc99"
     end
     on_intel do
-      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.8/agent-audit-kit_0.7.8_darwin_amd64.tar.gz"
-      sha256 "d927ec03d876391591a39100ed3b6a55316c5f646a0c90a717281d67b2a7094f"
+      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.9/agent-audit-kit_0.7.9_darwin_amd64.tar.gz"
+      sha256 "497997e5bcfdc740c1d30017d51d6b04c1fee94abb251b5483d20d138c8e9b65"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.8/agent-audit-kit_0.7.8_linux_arm64.tar.gz"
-      sha256 "4fefb66aefaa7cae518b431fd9503d988881a21358689e760871e73406ff0e1d"
+      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.9/agent-audit-kit_0.7.9_linux_arm64.tar.gz"
+      sha256 "c76eea6196a72b893335602322ceb0d8956c278ad6e3f0f789c106881cbadd14"
     end
     on_intel do
-      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.8/agent-audit-kit_0.7.8_linux_amd64.tar.gz"
-      sha256 "5ecacc70b06b710eba7887f1294e7ef4d279999970eb3c935d568e96e01d3d7c"
+      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.9/agent-audit-kit_0.7.9_linux_amd64.tar.gz"
+      sha256 "0325f4538eaeee60e787488814e39bf3cf071a873d64de169e79ac052eca19a7"
     end
   end
 
