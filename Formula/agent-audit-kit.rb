@@ -1,31 +1,31 @@
 # Rendered by scripts/render_packaging.py in sattyamjjain/agent-audit-kit from
-# packaging/homebrew/agent-audit-kit.rb.tmpl, for release v0.7.10. Each release
+# packaging/homebrew/agent-audit-kit.rb.tmpl, for release v0.7.11. Each release
 # replaces this file; change the template there, not here.
 class AgentAuditKit < Formula
   desc "Security scanner for MCP-connected AI agent pipelines"
   homepage "https://github.com/sattyamjjain/agent-audit-kit"
-  version "0.7.10"
+  version "0.7.11"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.10/agent-audit-kit_0.7.10_darwin_arm64.tar.gz"
-      sha256 "dac8a499827dfb9fb367cfc1f864e6a37f17c4ef1c2e012498586ca001bd79e0"
+      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.11/agent-audit-kit_0.7.11_darwin_arm64.tar.gz"
+      sha256 "d15e3b7358ac0c9127199b65dc29376bd72985ca98a2533fcbf25e0946658447"
     end
     on_intel do
-      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.10/agent-audit-kit_0.7.10_darwin_amd64.tar.gz"
-      sha256 "bdef78a04352010f47d49bd7fae5a8abe52333fe19cc162e7724196683f83da7"
+      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.11/agent-audit-kit_0.7.11_darwin_amd64.tar.gz"
+      sha256 "2387da85263689573f4f7f581cd8e4f22645207c8a7181621239613c0345e5af"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.10/agent-audit-kit_0.7.10_linux_arm64.tar.gz"
-      sha256 "4fd330fc145dd6933b21518d5d70e9bd8ab99c3e0d4e6c7a5c6b30c2662ef823"
+      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.11/agent-audit-kit_0.7.11_linux_arm64.tar.gz"
+      sha256 "d3c1488a086c0ac036b0602d0b176b95d55f816887fc389ac15975c27290fe45"
     end
     on_intel do
-      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.10/agent-audit-kit_0.7.10_linux_amd64.tar.gz"
-      sha256 "206d01a952c238e25449465e289ecf01ca050a92c7328acce92baf6e95aa47e6"
+      url "https://github.com/sattyamjjain/agent-audit-kit/releases/download/v0.7.11/agent-audit-kit_0.7.11_linux_amd64.tar.gz"
+      sha256 "bc3aaaee1f825707af7128919c1fc18b2110758272cbaa69a9faa35c391dce63"
     end
   end
 
